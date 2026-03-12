@@ -1,0 +1,9 @@
+# Compiled binaries
+stockcron
+stockserver
+
+# Old SQLite database
+stocks.db
+
+# Local config with real credentials — use config.example.yaml as template
+config.yaml

@@ -1,0 +1,20 @@
+tickers:
+  - AAPL
+  - GOOGL
+  - MSFT
+
+db_dsn: postgres://stockcron:stockcron@localhost:5432/stockcron?sslmode=disable
+
+telegram:
+  bot_token: "YOUR_BOT_TOKEN"       # from @BotFather on Telegram
+  channel_id: "@your_channel"       # or numeric chat ID e.g. -1001234567890
+
+server:
+  port: 8080
+
+indicators:
+  ma_short:    5
+  ma_long:     20
+  macd_fast:   12
+  macd_slow:   26
+  macd_signal: 9
